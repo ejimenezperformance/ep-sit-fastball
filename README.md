@@ -7,6 +7,10 @@ Statcast bat tracking now records whether each swing is early, on time or late. 
 the Baseball Savant swing-timing leaderboards (2024–2026) to test four questions, with decision
 rules written before the analysis ([`docs/PREREGISTRATION.md`](docs/PREREGISTRATION.md)).
 
+![Hitters time the fastball and adjust to everything else](figures/fig1_league.png)
+
+![The fastball trade-off: few hitters are on time to both](figures/fig2_tradeoff.png)
+
 ## Findings
 
 | # | Question | Rule | Result |
@@ -15,9 +19,6 @@ rules written before the analysis ([`docs/PREREGISTRATION.md`](docs/PREREGISTRAT
 | H2 | Is being on time vs breaking + offspeed a repeatable skill? | Year-to-year r, lower CI > 0.30 in both season pairs | **CONFIRMED** (r = 0.60 [0.52, 0.68] and 0.65 [0.56, 0.73]) |
 | H3 | Is there a fastball trade-off? | Late % vs fastballs correlates negatively with early % vs non-fastballs (2026) | **CONFIRMED** (r = −0.27 [−0.37, −0.17]) |
 | H4 | Does on-time % vs non-fastballs predict next-season xwOBA vs non-fastballs beyond current xwOBA? | Coefficient > 0, CI excludes 0 | **NOT CONFIRMED** (0.07 SD [−0.00, 0.15]) |
-
-![Everyone sits fastball](figures/fig1_league.png)
-![The fastball trade-off](figures/fig2_tradeoff.png)
 
 **In plain terms.** Against fastballs the median hitter is early on 3% of swings and late on 22%.
 Against breaking balls and offspeed it flips: early on 42% and late on 5%. Hitters time the

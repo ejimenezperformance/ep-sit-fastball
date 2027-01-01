@@ -7,6 +7,12 @@ El bat tracking de Statcast ya registra si cada swing llega adelantado, a tiempo
 proyecto usa los leaderboards de timing del swing de Baseball Savant (2024–2026) para responder cuatro
 preguntas, con las reglas de decisión escritas antes del análisis ([`docs/PREREGISTRATION.md`](docs/PREREGISTRATION.md)).
 
+![Los bateadores sincronizan para la recta y ajustan al resto](figures/fig1_league.png)
+
+![El costo de ir por la recta: pocos llegan a tiempo a ambos](figures/fig2_tradeoff.png)
+
+*Gráficas en inglés: Fastballs = rectas; Breaking balls + offspeed = rompientes y cambios; Early / On time / Late = adelantado / a tiempo / atrasado.*
+
 ## Hallazgos
 
 | # | Pregunta | Resultado |
