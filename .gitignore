@@ -1,0 +1,4 @@
+data/
+results/hitter_seasons.csv
+results/pairs.csv
+__pycache__/
